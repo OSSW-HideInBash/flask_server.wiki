@@ -1,4 +1,6 @@
- Overview
+# ** Overview**
+
+
 This script forms the core pipeline of the AnimatedDrawings system, taking a single image input and generating an animated character using pose annotation and motion retargeting configuration.
 
 It runs in two stages:
@@ -6,8 +8,11 @@ It runs in two stages:
 Extracts annotations (skeleton and segmentation) from an image.
 
 Uses those annotations to generate a full animation using a predefined motion and retargeting configuration.
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 
-⚙️ Pipeline Steps
+
+**# ⚙️ Pipeline Steps**
+
 1. image_to_annotations(img_fn, char_anno_dir)
 Takes an image (e.g., a hand-drawn character).
 
@@ -30,12 +35,16 @@ A predefined motion (e.g., "dab", "wave_hello", etc.)
 
 A retargeting configuration that maps motion skeletons to the character skeleton
 
-Output: an animated video (usually saved as video.gif or .mp4)
+Output: an animated video (usually saved as video.gif or .mp4), but here, we intended gif as the default format
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 
-📥 Command-Line Usage
+# **📥 Command-Line Usage**
+
 python image_to_animation.py <image_path> <output_annotation_dir> [<motion_index>]
 
-🎭 Motion Configuration Options
+
+**# 🎭 Motion Configuration Options**
+
 
 0 | dab.yaml | Dabbing
 
@@ -50,7 +59,8 @@ python image_to_animation.py <image_path> <output_annotation_dir> [<motion_index
 5 | zombie.yaml | Zombie-style walk
 
 
-🧬 Retargeting Configuration
+**# 🧬 Retargeting Configuration**
+
 The script uses logic to automatically select the right retarget config file based on the chosen motion index:
 
 1 | mixamo_fff.yaml | For Mixamo-style motions
