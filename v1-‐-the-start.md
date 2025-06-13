@@ -38,10 +38,15 @@ python image_to_animation.py <image_path> <output_annotation_dir> [<motion_index
 🎭 Motion Configuration Options
 
 0 | dab.yaml | Dabbing
+
 1 | jesse_dance.yaml | Jesse-style dancing
+
 2 | jumping.yaml | Jumping motion
+
 3 | jumping_jacks.yaml | Jumping jacks
+
 4 | wave_hello.yaml | Waving hello
+
 5 | zombie.yaml | Zombie-style walk
 
 
@@ -49,7 +54,9 @@ python image_to_animation.py <image_path> <output_annotation_dir> [<motion_index
 The script uses logic to automatically select the right retarget config file based on the chosen motion index:
 
 1 | mixamo_fff.yaml | For Mixamo-style motions
+
 3 | cmu1_pfp.yaml | For CMU jumping motions
+
 other | fair1_ppf.yaml (default) | General-purpose fallback
 
 !!!!!! please be noted that if the right retarget config file is not selected, error 500 will pop-up, caused by the backend, saying they cannot find 
